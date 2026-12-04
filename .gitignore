@@ -36,4 +36,5 @@ build/
 .vscode/
 
 ### Mac OS ###
-.DS_Store_archive_FlockApp/
+.DS_Store
+._archive_FlockApp/
